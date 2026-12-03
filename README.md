@@ -7,7 +7,7 @@ Start with `docs/BUILD-SPEC.md` and `CLAUDE.md`. Client-facing scope and kickoff
 ## Run it locally
 
 Needs [bun](https://bun.sh), [Docker](https://docs.docker.com/get-docker/), the
-[Supabase CLI](https://supabase.com/docs/guides/local-development/cli/getting-started) and (for edge
+[Supabase CLI](https://supabase.com/docs/guides/local-development/cli/getting-started) (2.65.5, the version CI pins; newer CLIs reject this `config.toml`) and (for edge
 function tests) [Deno 2](https://deno.com).
 
 ```bash

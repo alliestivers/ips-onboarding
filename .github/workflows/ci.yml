@@ -60,7 +60,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: supabase/setup-cli@v1
         with:
-          version: latest
+          version: 2.65.5
       - name: Start Postgres, apply migrations and seed
         run: supabase db start
       - name: RLS and approval-guard tests
