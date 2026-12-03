@@ -3,7 +3,7 @@
   "lint": { "rules": { "tags": ["recommended"] } },
   "fmt": { "lineWidth": 110, "singleQuote": true },
   "tasks": {
-    "check": "deno check _shared/**/*.ts */index.ts",
+    "check": "deno check .",
     "test": "deno test --allow-env=IRIS_MODE,SMS_MODE,EMAIL_MODE,AI_MODE,ESIGN_MODE,PROCESSORS_MODE,COMMS_MODE"
   }
 }
